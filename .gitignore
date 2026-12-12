@@ -1,0 +1,14 @@
+build/
+Build/
+build-*/
+*.exe
+*.obj
+*.o
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+*.bin
+.idea/
+.vscode/
