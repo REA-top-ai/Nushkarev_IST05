@@ -1,7 +1,8 @@
 cmake_minimum_required(VERSION 3.20)
-project(budget_tracker LANGUAGES C)
+project(budget_tracker LANGUAGES CXX)
 
-set(CMAKE_C_STANDARD 11)
-set(CMAKE_C_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_STANDARD 20)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
 
-add_executable(budget_tracker main.c)
+add_executable(budget_tracker main.cpp)
